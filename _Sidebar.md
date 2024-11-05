@@ -1,0 +1,8 @@
+- [Accueil](Home)
+- [Installation](Installation)
+- [Guide d'utilisation](Guide-d'utilisation)
+  - [Fonctions de base](Fonctions-de-base)
+  - [Fonctions avancées](Fonctions-avancees)
+- [API](API)
+- [FAQ](FAQ)
+- [Contributions](Contributions)
