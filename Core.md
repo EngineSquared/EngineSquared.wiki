@@ -1,0 +1,1 @@
+# E² Core main functionalities
