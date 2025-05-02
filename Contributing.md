@@ -19,10 +19,6 @@
   - [Header](#header)
   - [File and folder naming](#file-and-folder-naming)
 - [Code Documentation](#code-documentation)
-- [Testing Policies](#testing-policies)
-  - [Unit tests](#unit-tests)
-  - [Functional tests](#functional-tests)
-- [Support and Contact](#support-and-contact)
 
 ## How to contribute
 
@@ -174,7 +170,7 @@ ReturnType ES::Plugin::Math::3D::FunctionName() {
 ### Header
 
 Each `.hpp` must contain an header guard of this form:
-  
+
 ```cpp
 /**************************************************************************
  * [name of the project] [version of the project]
@@ -210,15 +206,3 @@ Folder names should be named with dash-case convention like `./foo-bar/`.
 ## Code Documentation
 
 To have a consistent codebase, we follow a documentation style. This documentation style is enforced by Doxygen. You can find the configuration file in the root of the project.
-
-## Testing policies
-
-### Unit tests
-
-Library: [GTest](https://google.github.io/googletest/primer.html)
-
-We want to have a good coverage of the codebase. We don't have a coverage goal at the moment, but maximizing coverage is a good thing.
-
-### Functional tests
-
-We don't force you to do functional tests, but if you can do it, it's better. You can create a little project demonstrating the feature you added.

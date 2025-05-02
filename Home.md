@@ -10,6 +10,10 @@ Installation guidelines can be found in [Installation](Installation)
 
 Usage of core features can be found in [Core](Core)
 
+## Testing policy
+
+Information about the testing policy can be found in [Testing Policy](Testing_Policy)
+
 ## Contributing
 
 We welcome contributions from the community to enhance and improve this project. If you're interested in getting involved, please refer to our [Contributing](Contributing) page for more information.
