@@ -1,4 +1,4 @@
-# CONTRIBUTING GUIDELINES
+# Contributing
 
 ## Table of Contents
 
@@ -23,7 +23,6 @@
   - [Unit tests](#unit-tests)
   - [Functional tests](#functional-tests)
 - [Support and Contact](#support-and-contact)
-- [Core Team](#core-team)
 
 ## How to contribute
 
@@ -223,13 +222,3 @@ We want to have a good coverage of the codebase. We don't have a coverage goal a
 ### Functional tests
 
 We don't force you to do functional tests, but if you can do it, it's better. You can create a little project demonstrating the feature you added.
-
-## Support and contact
-
-If you have any questions or need assistance, refer to the [Core Team](#core-team) or open an issue.
-
-## Core Team
-
- | <a href="https://github.com/Miou-zora"><img alt="Miou-zora" src="https://avatars.githubusercontent.com/u/91665686?v=4" width="100"></a> | <a href="https://github.com/ripel2"><img alt="Ripel2" src="https://avatars.githubusercontent.com/u/70372762?v=4" width="100"></a> | <a href="https://github.com/MasterLaplace"><img alt="MasterLaplace" src="https://avatars.githubusercontent.com/u/60772783?v=4" width="100"></a> |
-| --- | --- | --- |
-| [Miouzora](https://github.com/Miou-zora) | [Ripel2](https://github.com/ripel2) | [Master_Laplace](https://github.com/MasterLaplace) |
