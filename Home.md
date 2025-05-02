@@ -4,8 +4,8 @@ This wiki is the official source of information for how to use the Engine² proj
 
 ## Installation
 
-Installation guidelines can be found in [Installation](_Installation)
+Installation guidelines can be found in [Installation](Installation)
 
 ## Contributing
 
-We welcome contributions from the community to enhance and improve this project. If you're interested in getting involved, please refer to our [Contributing](_Contributing) page for more information.
+We welcome contributions from the community to enhance and improve this project. If you're interested in getting involved, please refer to our [Contributing](Contributing) page for more information.
