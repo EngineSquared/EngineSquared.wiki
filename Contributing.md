@@ -1,0 +1,1 @@
+Contributing guidelines can be found at the root of the repository, in the [CONTRIBUTING.md](https://github.com/EngineSquared/EngineSquared/blob/main/CONTRIBUTING.md) file.
