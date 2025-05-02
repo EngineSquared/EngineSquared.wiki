@@ -13,5 +13,5 @@ We welcome contributions from the community to enhance and improve this project.
 ## Core Team
 
  | <a href="https://github.com/Miou-zora"><img alt="Miou-zora" src="https://avatars.githubusercontent.com/u/91665686?v=4" width="100"></a> | <a href="https://github.com/ripel2"><img alt="Ripel2" src="https://avatars.githubusercontent.com/u/70372762?v=4" width="100"></a> | <a href="https://github.com/MasterLaplace"><img alt="MasterLaplace" src="https://avatars.githubusercontent.com/u/60772783?v=4" width="100"></a> | <a href="https://github.com/Divengerss"><img alt="Divengerss" src="https://avatars.githubusercontent.com/u/72025994?v=4" width="100"></a> |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | [Miouzora](https://github.com/Miou-zora) | [Ripel2](https://github.com/ripel2) | [Master_Laplace](https://github.com/MasterLaplace) | [Divengerss](https://github.com/Divengerss) |
