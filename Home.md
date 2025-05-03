@@ -18,7 +18,7 @@ Information about the testing policy can be found in [Testing Policy](Testing%20
 
 ## Contributing
 
-We welcome contributions from the community to enhance and improve this project. If you're interested in getting involved, please refer to our [Contributing](Contributing) page for more information.
+Contributions from the community are welcome to enhance and improve this project. If you're interested in getting involved, please refer to the [Contributing](Contributing) page for more information.
 
 ## Core Team
 
