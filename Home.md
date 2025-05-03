@@ -14,7 +14,7 @@ Usage of specific plugins can be found in [Plugins](Plugins)
 
 ## Testing policy
 
-Information about the testing policy can be found in [Testing Policy](Testing_Policy)
+Information about the testing policy can be found in [Testing Policy](Testing%20Policy)
 
 ## Contributing
 
