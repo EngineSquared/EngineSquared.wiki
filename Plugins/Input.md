@@ -40,7 +40,7 @@ It is then possible to get a reference to the InputManager resource using the `G
 ```cpp
 #include "Input.hpp"
 
-void test(ES::Engine::Core &core) {
+void TestSystem(ES::Engine::Core &core) {
     // Get the InputManager resource
     auto &inputManager = core.GetResource<ES::Plugin::Input::InputManager>();
 }
