@@ -9,7 +9,8 @@ Installation guidelines can be found in [Installation](Installation)
 ## Features
 
 Usage of core features can be found in [Core](Core)
-Usage of specific plugins can be found in [Plugins](Plugins) 
+
+Usage of specific plugins can be found in [Plugins](Plugins)
 
 ## Testing policy
 
