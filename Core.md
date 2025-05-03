@@ -2,7 +2,7 @@
 
 Engine² is based on a ECS architecture, which means that the main functionalities are based on the Entity, Component and System pattern. This pattern is used to separate the data from the logic, making the code more modular and easier to maintain. We additionally use the Resource pattern to store data that is unique, heavy, shared between multiple entities or not related to any entity at all.
 
-If you don't know how ECS works, you can read more about it [here](https://en.wikipedia.org/wiki/Entity_component_system).
+If you don't know how an ECS works, you can read more about it [here](https://en.wikipedia.org/wiki/Entity_component_system).
 
 In this section, we will cover the main functionalities of the Engine² Core, which are the Entity, Component and System structures / classes / patterns.
 

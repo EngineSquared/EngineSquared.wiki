@@ -2,10 +2,86 @@
 
 ## Unit tests
 
-Library: [GTest](https://google.github.io/googletest/primer.html)
+Unit tests should be written for all engine features. This includes:
+- Entity manipulation (adding/removing components, checking if components exist, etc.)
+- System containers
+- Resource containers
+- System scheduling
+- Resource loading and unloading
 
-We want to have a good coverage of the codebase. We don't have a coverage goal at the moment, but maximizing coverage is a good thing.
+Unit tests should also be written for every plugin that does not implement interaction with graphics or sound. This includes:
+- Utils (e.g. math, string manipulation, etc.)
+- Physics (e.g. collision detection, rigid body simulation, etc.)
+- Scripting
+- Scene management
+- ... and any other plugins that do not implement interaction with graphics or sound
+
+### Library used
+
+[GTest](https://google.github.io/googletest/primer.html) is used to write unit tests.
+
+### Unit tests structure
+
+Unit tests should be stored in a subfolder named `tests` in the same folder as the source code. (engine / plugin / etc.)
+If a lot of unit tests are written, it is recommended to create a subfolder named `tests` in the `src` folder of the plugin / engine / etc.
+Each separate feature should have a cpp file made to test it. For example:
+- `tests/EntityTest.cpp` for testing entity manipulation
+- `tests/StartupTest.cpp` for testing system scheduling with the startup scheduler
+- ...
+Each cpp file name should end with "Test.cpp" to be easily identified as a test file. Every other file should only be used for implementation.
+
+### Unit tests compilation
+
+Unit tests are compiled using xmake.
+Each cpp file should be compiled as a separate executable file, to allow tests to continue even if one of them fails.
+A main.cpp file should be created in the tests folder as well, which will be used to run all the tests. This file should include the GTest header and call `RUN_ALL_TESTS()` at the end of the file.
+This boilerplate code can be added to the `xmake.lua` file when creating a new plugin:
+```lua
+for _, file in ipairs(os.files("tests/**.cpp")) do
+    local name = path.basename(file)
+    if name == "main" then
+        goto continue
+    end
+    target(name)
+        set_kind("binary")
+        if is_plat("linux") then
+            add_cxxflags("--coverage", "-fprofile-arcs", "-ftest-coverage", {force = true})
+            add_ldflags("--coverage")
+        end
+        set_default(false)
+        set_languages("cxx20")
+        add_links("gtest")
+        add_tests("default")
+        add_packages("glm", "entt", "gtest", "spdlog", "fmt")
+
+        -- add dependencies to tests
+        -- add_deps("ExampleDependency")
+
+        add_files(file)
+        add_files("tests/main.cpp")
+        if is_mode("debug") then
+            add_defines("DEBUG")
+        end
+    ::continue::
+end
+```
+
+### Unit tests goals
+
+Unit tests should cover as much cases as possible. The coverage goal is 90% for all testable features.
 
 ## Functional tests
 
-We don't force you to do functional tests, but if you can do it, it's better. You can create a little project demonstrating the feature you added.
+The best way to write functional tests is to use the engine to make small projects,
+either by contributing to EngineSquared's examples or by creating new projects specific to new features.
+
+### Functional tests goals
+
+Functional tests aims to test the engine as a whole. Coverage is not tested here, but they should make sure that the engine works as expected.
+This includes:
+- Plugins can be created and bound to the engine properly
+- Plugins can be used in the engine properly
+- (for graphical plugins) The engine can render what's wanted properly (without any graphical glitches)
+- (for sound plugins) The engine can play sounds properly (without any sound glitches)
+- (for physics plugins) The engine can simulate physics properly (without any physics glitches or unexpected behaviors)
+- (for scripting plugins) The engine can run scripts properly
