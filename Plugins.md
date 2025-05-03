@@ -2,13 +2,13 @@
 
 Currently available plugins are:
 
-- [Input](Plugins/Input)
-- [Math](Plugins/Math)
-- [Native Scripting](Plugins/Native%20Scripting)
-- [OpenGL](Plugins/OpenGL)
-- [Physics](Plugins/Physics)
-- [Relationship](Plugins/Relationship)
-- [Rendering Pipeline](Plugins/Rendering%20Pipeline)
-- [Scene Management](Plugins/Scene)
-- [UI](Plugins/UI)
-- [Window](Plugins/Window)
+- [Input](Input)
+- [Math](Math)
+- [Native Scripting](Native%20Scripting)
+- [OpenGL](OpenGL)
+- [Physics](Physics)
+- [Relationship](Relationship)
+- [Rendering Pipeline](Rendering%20Pipeline)
+- [Scene Management](Scene)
+- [UI](UI)
+- [Window](Window)
