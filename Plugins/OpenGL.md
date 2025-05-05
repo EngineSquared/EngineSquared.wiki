@@ -4,7 +4,7 @@ The Plugin OpenGL is designed to provide a OpenGL-based rendering pipeline. It u
 
 ---
 
-### Key Features
+## Key Features
 
 1. **Shader Management**:
     - Supports loading, compiling, and linking GLSL shaders (vertex and fragment shaders).
@@ -43,7 +43,7 @@ The Plugin OpenGL is designed to provide a OpenGL-based rendering pipeline. It u
 
 ---
 
-### Plugin Structure
+## Plugin Structure
 
 The plugin is organized into several components, each responsible for a specific aspect of OpenGL rendering:
 
@@ -70,7 +70,7 @@ The plugin is organized into several components, each responsible for a specific
 
 ---
 
-### How to Use **PluginOpenGL**
+## How to Use **PluginOpenGL**
 
 Here is a simple example of how to use the Plugin OpenGL in your application:
 
