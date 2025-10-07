@@ -40,9 +40,9 @@ Before contributing, make sure to check if there's an existing pull request for 
 
 When you do a pull request, you have to use the following rules:
 
-- Name the pull request with a short description
-- Describe the pull request with a description of what you did
-- Add the core team as reviewers
+- Name the pull request with the same convention as [commit convention](#commit-naming-convention).
+- Describe the pull request with a description of what you did.
+- Add the core team as reviewers.
 - You have to squash your commits to one commit with the number of the issue and the short description. (It should be automatic)
 
 If the pull request is related to an issue, you have to add the issue number in the description.
