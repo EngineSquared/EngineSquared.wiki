@@ -12,6 +12,10 @@ Usage of core features can be found in [Core](Core)
 
 Usage of specific plugins can be found in [Plugins](Plugins)
 
+## Examples
+
+The most straightforward way to learn how to use Engine² is to look at provided examples [here](https://github.com/EngineSquared/EngineSquared/tree/main/examples).
+
 ## Testing policy
 
 Information about the testing policy can be found in [Testing Policy](Testing%20Policy)
