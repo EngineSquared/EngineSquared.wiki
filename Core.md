@@ -33,31 +33,31 @@ Entity entity = core.createEntity();
 #### Adding a Component
 
 ```cpp
-entity.AddComponent<Position>(core, 10.0f, 20.0f);
+entity.AddComponent<Position>(10.0f, 20.0f);
 ```
 
 #### Adding a component uniquely if it doesn't exist
 
 ```cpp
-entity.AddComponentIfNotExists<Position>(core, 10.0f, 20.0f);
+entity.AddComponentIfNotExists<Position>(10.0f, 20.0f);
 ```
 
 #### Adding a temporary component
 
 ```cpp
-entity.AddTemporaryComponent<Position>(core);
+entity.AddTemporaryComponent<Position>();
 ```
 
 #### Removing a Component
 
 ```cpp
-entity.RemoveComponent<Position>(core);
+entity.RemoveComponent<Position>();
 ```
 
 #### Checking if multiple components exist (or one)
 
 ```cpp
-if (entity.HasComponents<Position, Rotation>(core))
+if (entity.HasComponents<Position, Rotation>())
 {
     // Do something
 }
