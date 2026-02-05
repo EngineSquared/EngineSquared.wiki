@@ -1,4 +1,4 @@
-# OpenGL Plugin
+#  Plugin
 
 The Plugin OpenGL is designed to provide a OpenGL-based rendering pipeline. It use modern OpenGL (version 4.2) to handle rendering tasks such as drawing text, sprites, meshes with lights and managing shaders, textures, materials, fonts and OpenGL buffers.
 
