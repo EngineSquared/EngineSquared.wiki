@@ -1,1 +1,1 @@
-<p align="center">©2024-2026 - EngineSquared - All rights reserved - <a href="</a> - v0.2.0</p>
+<p align="center">©2024-2026 - EngineSquared - All rights reserved - <a href="">v0.2.0</a></p>
