@@ -144,7 +144,7 @@ We also have a CI that will update the code style automatically. So don't forget
 As we are using C++, we have to use namespaces. The namespace should define precisely what the file is about. For example, if you have a `.hpp` that contains all the math functions, you should put it in the `math` namespace like:
 
 ```cpp
-namespace ES::Plugin::Math::3D {
+namespace Math {
   // Your code here
 }
 ```
@@ -152,50 +152,44 @@ namespace ES::Plugin::Math::3D {
 and in the `.cpp` file, you should put it in the same namespace as:
 
 ```cpp
-ReturnType ES::Plugin::Math::3D::FunctionName() {
+namespace Math {
+ReturnType ClassName::FunctionName() {
   // Your code here
+}
 }
 ```
 
 > [!WARNING]
 > Don't put global namespace in the `.cpp` file like:
 > ```cpp
-> namespace ES::Plugin::Math::3D {
->   ReturnType FunctionName() {
->     // Your code here
->   }
+> ReturnType Math::ClassName::FunctionName() {
+>   // Your code here
 > }
 > ```
 
-### Header
+#### Kinds
 
-Each `.hpp` must contain an header guard of this form:
+In Engine², you can have a lot of different kind of data that you can use as a suffix of namespaces, here is some namespaces that you can use to make your implementations:
 
+- `Component`
+- `System`
+- `Resource`
+- `Plugin`
+- `Utils` (which is kinda delicate as it's often a dump for everything)
+- `Exceptions`
+- ...
+
+Then, for example, if you want to implement a component in a "foo" plugin, you should have this in the `.hpp` file:
 ```cpp
-/**************************************************************************
- * [name of the project] [version of the project]
- *
- * [name of the project] is a software package, part of the Engine².
- *
- * This file is part of the [name of the project] project that is under GPL-3.0 License.
- * Copyright © 2024 by @EngineSquared, All rights reserved.
- *
- * [name of the project] is a free software: you can redistribute it and/or modify
- * it under the terms of the GPL-3.0 License as published by the
- * Free Software Foundation. See the GPL-3.0 License for more details.
- *
- * @file [name of the file]
- * @brief [short description of the file]
- *
- * [long description of the file]
- *
- * @author @[your name]
- * @version [version of the file]
- * @date [date of the file]
- **************************************************************************/
+...
+namespace Foo::Component {
+...
+} // namespace Foo::Component
 ```
 
-You can find an example of a header guard in the [vk-wrapper/src/queueFamilies/QueueFamilies.hpp](https://github.com/EngineSquared/EngineSquared/blob/main/src/plugin/vk-wrapper/src/queueFamilies/QueueFamilies.hpp) plugin file.
+### Headers
+
+You should not put header guards at the beginning of the files. If you find some, it's maybe a reliquat of old coding style in the project and you're fre
 
 ### File and folder naming
 
