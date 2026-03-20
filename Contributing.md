@@ -30,7 +30,7 @@ There is currently 4 kinds of issues you can create:
 - Feature: if you want to suggest a feature you want in the engine / project
 - Bug: if you found a possible bug or an undefined behavior you think it should be there
 - Question: if there is something not clear at all, where you can't find in the documentation or you just want information like an advice or whatever not related to the project's codebase
-- Blank issue: if those 3 previous kinds of issues doesn't correspond to the thing you want to ask
+- Blank: if those 3 previous kinds of issues doesn't correspond to the thing you want to ask
 
 Before contributing, make sure to check if there's an existing issue for the task you want to work on.
 If not, you can create an issue with the following rules:
@@ -64,7 +64,7 @@ To meet the requirements of the project, the pull request has to be approved by 
 ## Project structure
 
 Currently, the project contains 2 main parts: the engine squared core and plugins, respectively located in `./src/engine` and `./src/plugin`.
-The core contains the minimal code to have a working engine. The plugins contain the code for the plugins that can be added to the engine. The plugins are part of the engine that is used for a specific purpose (`Math` for every utility math functions or `VkWrapper` for all the Vulkan wrapper and utility functions).
+The core contains the minimal code to have a working engine. The plugins contain the code for the plugins that can be added to the engine. The plugins are part of the engine that is used for a specific purpose.
 
 ## Commit naming convention
 
@@ -80,7 +80,7 @@ The core contains the minimal code to have a working engine. The plugins contain
   └─⫸ Commit Type: build|ci|docs|feat|fix|perf|refactor|test|chore
 ```
 
-The `<type>` and `<summary>` fields are mandatory, the `(<scope>)` field is optional.
+The `<type>` and `<short summary>` fields are mandatory, the `(<scope>)` field is optional.
 
 #### Type
 
