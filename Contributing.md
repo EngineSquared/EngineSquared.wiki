@@ -22,16 +22,21 @@
 
 ## How to contribute
 
-You can contribute to the project in several ways. You can either report a bug, request a feature, or discuss the current state of the project. To do so, you can create an issue or a pull request.
+You can contribute to the project in several ways. You can either report a bug, request a feature, discuss the current state of the project or request a modification from your work. To do so, you can create an issue or a pull request with your fork.
 
 ### Creating an issue
 
-Before contributing, make sure to check if there's an existing issue for the task you want to work on.
+There is currently 4 kinds of issues you can create:
+- Feature: if you want to suggest a feature you want in the engine / project
+- Bug: if you found a possible bug or an undefined behavior you think it should be there
+- Question: if there is something not clear at all, where you can't find in the documentation or you just want information like an advice or whatever not related to the project's codebase
+- Blank issue: if those 3 previous kinds of issues doesn't correspond to the thing you want to ask
 
+Before contributing, make sure to check if there's an existing issue for the task you want to work on.
 If not, you can create an issue with the following rules:
 
 - Name the issue with a short description
-- Describe the issue with a description
+- Fill the fields asked by the template
 - Add labels to the issue
 
 ### Creating a pull request
@@ -40,8 +45,7 @@ Before contributing, make sure to check if there's an existing pull request for 
 
 When you do a pull request, you have to use the following rules:
 
-- Name the pull request with the same convention as [commit convention](#commit-naming-convention).
-- Describe the pull request with a description of what you did.
+- Fill the pull request with details asked in the template. You must not remove check box excepting it is clearly said. If a field is not relevant to the PR you made, don't remove it, just say "None".
 - Add the core team as reviewers.
 - You have to squash your commits to one commit with the number of the issue and the short description. (It should be automatic)
 
@@ -49,10 +53,10 @@ If the pull request is related to an issue, you have to add the issue number in 
 
 If the pull request is related to a graphical feature, you have to add a screenshot of the feature in the description or a link to a video or a link to a repository with the feature.
 
-To meet the requirements of the project, the pull request has to be approved by the core team and have tests if applicable. (Look at [Testing Policies](#testing-policies) for more details)
+To meet the requirements of the project, the pull request has to be approved by one member of the core team and have tests if applicable. (Look at [Testing Policies](#testing-policies) for more details)
 
 > [!IMPORTANT]
-> In the case your feature is "critical" (we don't have a definition of "critical" yet but for example, it can be a major feature or modification/addition of data inside CONTRIBUTING), you must add "critical" label to your pull request.
+> In the case your feature is "critical" (we don't have a definition of "critical" yet but for example, it can be a major feature), you must add "critical" label to your pull request.
 > If it's a draft, it will do nothing.
 > If it's a final version, it will be automatically merged only if all the core team members approve it (and all other needed CI job succeed).
 > When "critical" label is added, the Core teams will automatically be added as reviewers.
