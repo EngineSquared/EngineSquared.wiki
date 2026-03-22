@@ -165,7 +165,7 @@ ReturnType ClassName::FunctionName() {
 ```
 
 > [!WARNING]
-> Don't put global namespace in the `.cpp` file like:
+> Don't put local namespace in the `.cpp` file like:
 > ```cpp
 > ReturnType Math::ClassName::FunctionName() {
 >   // Your code here
