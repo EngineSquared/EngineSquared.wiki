@@ -98,14 +98,14 @@ Must be one of the following:
 
 #### Scope
 
-The scope should be the name of the file, the directory or the feature involved in the commit.
+The scope should be the plugin / core related to the feature involved in the commit.
 
 Here are some examples:
 
-* gitignore
-* main
-* action
-* readme
+* Core
+* Physics
+* Graphic
+* NativeScripting
 
 #### Summary
 
@@ -114,6 +114,7 @@ Use the summary field to provide a succinct description of the change:
 * use the imperative, present tense: "change" not "changed" nor "changes"
 * don't capitalize the first letter
 * no dot (.) at the end
+* must be in English
 
 > [!IMPORTANT]
 > We a CI that check if your commit message is correct. If it's not, you will have to change it before pushing your code.
