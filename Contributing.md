@@ -130,15 +130,19 @@ To have a consistent codebase, we follow a coding style. This coding style is en
 
 #### Apply the coding style
 
-For bash users, you can use the following command to apply the coding style to the project:
+You can use the following command to apply the coding style to the project:
+
 ```bash
-find . -iname '*.hpp' -o -iname '*.cpp' | xargs clang-format -i
+xmake format
 ```
 
-For Windows users, you can use the following command to apply the coding style to the project:
-```powershell
-Get-ChildItem -Recurse -Include *.cpp, *.hpp | ForEach-Object { clang-format -i $_.FullName }
+And if you want to run format only on one file you can run:
+
+```bash
+xmake format f Foo.cpp Bar.hpp Fuzz.inl
 ```
+
+For more informations, type `xmake format -h`
 
 ### Automatic coding style
 
