@@ -66,6 +66,27 @@ for _, file in ipairs(os.files("tests/**.cpp")) do
 end
 ```
 
+### Unit tests execution
+
+#### Run all tests
+
+To run all unit tests you can type:
+
+```
+xmake test
+```
+
+#### Run specific tests
+
+If you want to run only 1 file of tests you can type:
+```
+xmake run [file without ".cpp"]
+```
+For example, if you want to run the test file "RegistryTest.cpp", you can type:
+```
+xmake run RegistryTest
+```
+
 ### Unit tests goals
 
 Unit tests should cover as much cases as possible. The coverage goal is 90% for all testable features.
