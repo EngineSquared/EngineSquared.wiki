@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+- [Build the project](#build-the-project)
 - [How to Contribute](#how-to-contribute)
   - [Creating an Issue](#creating-an-issue)
   - [Creating a Pull Request](#creating-a-pull-request)
@@ -19,6 +20,21 @@
   - [Header](#header)
   - [File and folder naming](#file-and-folder-naming)
 - [Code Documentation](#code-documentation)
+
+## Compile source code
+
+### Clone the project
+
+```console
+git clone https://github.com/EngineSquared/EngineSquared.git
+cd EngineSquared
+```
+
+### Compile source code
+
+```console
+xmake build -y
+```
 
 ## How to contribute
 
