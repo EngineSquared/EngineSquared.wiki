@@ -61,6 +61,7 @@ Before contributing, make sure to check if there's an existing pull request for 
 
 When you do a pull request, you have to use the following rules:
 
+- Name the pull request exactly like your commits
 - Fill the pull request with details asked in the template. You must not remove check box excepting it is clearly said. If a field is not relevant to the PR you made, don't remove it, just say "None".
 - Add the core team as reviewers.
 - You have to squash your commits to one commit with the number of the issue and the short description. (It should be automatic)
