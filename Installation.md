@@ -13,10 +13,9 @@ When running a build using xmake, compilation errors will tell what specific sys
 
 ## Compile the library
 
-1. Run `xmake build`
-2. Install required dependencies if needed (or use `xmake build -y` to install them automatically)
+1. Run `xmake build -y`
 
-## Compile against Engine²
+## Compile for external project using Engine²
 
 Right now, the only way to compile against Engine² is to compile against a local copy of the repository.
 This is done by adding the following lines to your `xmake.lua` file:
@@ -31,11 +30,3 @@ target("YourTarget")
     add_deps("EngineSquared") -- add Engine² as a dependency
 
 ```
-
-## Set up a development environment
-
-1. Open the repository using [Visual Studio](https://visualstudio.microsoft.com/)
-2. Execute `xmake project -k vsxmake -m "debug,release"` inside the root using a VS "Developer PowerShell"
-3. Open the created VS Solution using [Visual Studio](https://visualstudio.microsoft.com/) (/vsxmake2022/EngineSquared.sln)
-4. (Optional) Install Xmake VS extension
-5. Build the solution
