@@ -25,14 +25,14 @@
 
 ### Clone the project
 
-```console
+```
 git clone https://github.com/EngineSquared/EngineSquared.git
 cd EngineSquared
 ```
 
 ### Compile source code
 
-```console
+```
 xmake build -y
 ```
 
