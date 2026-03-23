@@ -106,3 +106,55 @@ This includes:
 - (for sound plugins) The engine can play sounds properly (without any sound glitches)
 - (for physics plugins) The engine can simulate physics properly (without any physics glitches or unexpected behaviors)
 - (for scripting plugins) The engine can run scripts properly
+
+### Examples
+
+To have better use case of plugins, this project have some examples of usage of different plugins (one or multiple).
+
+#### Setup
+
+To inject one of the example to the build system, you must add a configuration to xmake by doing:
+
+```
+xmake f --[example_folder_name]=y
+```
+
+For example, if you want to integrate the minimal use case of core you could type:
+
+```
+xmake f --basic_core_usage=y
+```
+
+Some special cases exist:
+
+##### All examples
+
+You can inject all examples by running:
+
+```
+xmake f --all_examples=y
+```
+
+##### Executable examples
+
+Some examples can be run without user interaction and in this case, they are specified with the file `.ci_run_target` in some of the example folder. You can inject them using this command:
+
+```
+xmake f --executable_examples=y
+```
+
+#### Run
+
+To run an example, after injecting it, you could run them by basically run the target like this:
+
+```
+xmake run [TargetName]
+```
+
+You can find the target name inside xmake file of examples.
+
+For example, for the usage of core, you can type:
+
+```
+xmake run BasicCoreUsage
+```
