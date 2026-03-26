@@ -20,6 +20,12 @@
   - [Header](#header)
   - [File and folder naming](#file-and-folder-naming)
 - [Code Documentation](#code-documentation)
+  - [Online](#online)
+  - [Local](#local)
+    - [Dependency](#dependency)
+    - [Build](#build)
+    - [Access](#access)
+
 
 ## Compile source code
 
@@ -225,4 +231,26 @@ Folder names should be named with dash-case convention like `./foo-bar/`.
 
 ## Code Documentation
 
-To have a consistent codebase, we follow a documentation style. This documentation style is enforced by Doxygen. You can find the configuration file in the root of the project.
+### Online
+
+If you want to look at the technical documentation of the project online, you can look at this website: https://enginesquared.github.io/EngineSquared/
+
+### Local
+
+#### Dependency
+
+If you are looking to check the local built documentation, you must install dependencies before with:
+```
+xmake require -yvD 669aeeefca743c148e2d935b3d3c69535c7491e6
+```
+
+#### Build
+
+Then after having dependencies installed, you can build the documentation with:
+```
+xmake build_documentation
+```
+
+#### Access
+
+Then you can access it through the file `docs/doxygen/html/index.html`
