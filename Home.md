@@ -6,6 +6,10 @@ This wiki is the official source of information for how to use the Engine² proj
 
 Installation guidelines can be found in [Installation](Installation)
 
+## Documentation
+
+You can find technical documentation here: [Documentation](https://enginesquared.github.io/EngineSquared/)
+
 ## Features
 
 Usage of core features can be found in [Core](Core)
