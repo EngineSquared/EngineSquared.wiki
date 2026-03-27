@@ -229,6 +229,12 @@ Source and header files should be named with PascalCase convention like `FooBar.
 
 Folder names should be named with dash-case convention like `./foo-bar/`.
 
+### Type naming
+
+Any kind of type in the engine should be the most explicit possible, no "nbr" for "number", no "lib" for "library", no "ctx" for "context". Everything should be the most understandable.
+
+Some exceptions can be made/found in the code base like "Id", "src" or "utils" but they are some very specific cases.
+
 ## Code Documentation
 
 ### Online
