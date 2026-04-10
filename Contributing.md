@@ -167,9 +167,11 @@ xmake format f Foo.cpp Bar.hpp Fuzz.inl
 
 For more informations, type `xmake format -h`
 
-### Automatic coding style
+### C++ files
 
-We also have a CI that will update the code style automatically. So don't forget to pull the latest changes before pushing your code.
+As the codebase is mainly c++ code, some choices are made to ensure the consistency across the codebase. 3 kind of c++ can be found: ".cpp", ".hpp" and ".ipp".
+
+For ".cpp" and ".hpp" those are just global convention made by c++ community. For the usage of ".ipp" files, you can check a [this issue](https://github.com/EngineSquared/EngineSquared/issues/526) to understand why we're using it for inline and templates implementation.
 
 ### Namespace convention
 
