@@ -6,6 +6,7 @@
 - [How to Contribute](#how-to-contribute)
   - [Creating an Issue](#creating-an-issue)
   - [Creating a Pull Request](#creating-a-pull-request)
+  - [Labels](#labels)
 - [Project Structure](#project-structure)
 - [Commit naming convention](#commit-naming-convention)
   - [Commit structure](#commit-structure)
@@ -83,6 +84,35 @@ To meet the requirements of the project, the pull request has to be approved by 
 > If it's a draft, it will do nothing.
 > If it's a final version, it will be automatically merged only if all the core team members approve it (and all other needed CI job succeed).
 > When "critical" label is added, the Core teams will automatically be added as reviewers.
+
+### Labels
+ 
+#### Naming Conventions
+ 
+- **Lowercase**, hyphen-separated: `good-first-issue`, `quality of life`
+- **No category prefixes** — label names are self-explanatory
+- **No version or platform suffixes** — labels describe the nature of the work
+
+| Label              | Meaning                    | Apply when...                                                          |
+|--------------------|----------------------------|------------------------------------------------------------------------|
+| `bug`.             | Something is broken        | You've identified a defect in existing behaviour                       |
+| `build`.           | Build system work          | The change touches `xmake.lua`, compiler flags, or dependencies        |
+| `chore`            | Housekeeping               | Maintenance with no runtime impact (templates, metadata, workflow)     |
+| `ci`               | CI/CD pipeline             | The change is scoped to `.github/workflows/` or automation             |
+| `documentation`    | Docs only                  | No executable code is touched — only prose, guides, or comments        |
+| `enhancement`      | New feature or improvement | Something that didn't exist before, or a significant extension         |
+| `good-first-issue` | Beginner-friendly          | Maintainers only — well-scoped, no deep architecture knowledge needed  |
+| `quality of life`  | Developer ergonomics       | Reduces friction without adding core features; pair with `enhancement` |
+| `refactor`         | Internal restructuring.    | Same behaviour, better implementation                                  |
+| `test`             | Test suite work.           | Adding, fixing, or wiring up tests                                     |
+ 
+Labels can be combined when genuinely applicable (e.g. `bug` + `refactor`, `ci` + `test`, `enhancement` + `quality of life`).
+  
+#### Who Applies Labels
+ 
+_Maintainers_ own label creation, triage, and final assignment.
+ 
+_Contributors_ can suggest labels in the issue body or a comment — but should not create new labels without prior discussion.
 
 ## Project structure
 
