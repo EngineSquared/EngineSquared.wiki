@@ -223,7 +223,11 @@ namespace Foo::Component {
 
 ### Headers
 
-You should not put header guards at the beginning of the files. If you find some, it's maybe a reliquat of old coding style in the project and you're fre
+You should not put header guards at the beginning of the files. If you find some, it's maybe a reliquat of old coding style in the project and you're free to remove it.
+
+### Constructors
+
+Class and struct constructors must use `{}` initializers instead of `()`. In a few very specific cases, using () is still allowed.
 
 ### File and folder naming
 
