@@ -21,6 +21,7 @@
   - [Header](#header)
   - [File and folder naming](#file-and-folder-naming)
 - [Code Documentation](#code-documentation)
+  - [Style](#style)
   - [Online](#online)
   - [Local](#local)
     - [Dependency](#dependency)
@@ -253,7 +254,7 @@ namespace Foo::Component {
 
 ### Headers
 
-You should not put header guards at the beginning of the files. If you find some, it's maybe a reliquat of old coding style in the project and you're free to remove it.
+You should not put header guards at the beginning of the files. If you find some, it may be a relic of old coding style in the project, and you are free to remove it.
 
 ### Constructors
 
@@ -272,6 +273,18 @@ Any kind of type in the engine should be the most explicit possible, no "nbr" fo
 Some exceptions can be made/found in the code base like "Id", "src" or "utils" but they are some very specific cases.
 
 ## Code Documentation
+
+### Style
+
+Some rules have been established to ensure the stability and consistency of code documentation across the codebase. Here is an exhaustive list:
+
+- Documentation must be written using `///`, not other formats such as `//!` or `/** */`.
+
+> [!NOTE]
+> If you find documentation that is not aligned with this, it may be a relic of old rules in the project, and you are free to update it.
+
+> [!TIP]
+> Here is common Doxygen tags you should use when writing code: `@struct`, `@class`, `@brief`, `@param`, `@tparam`, `@return`, `@see`
 
 ### Online
 
