@@ -27,6 +27,7 @@
     - [Dependency](#dependency)
     - [Build](#build)
     - [Access](#access)
+- [Architecture Decisions Record (ADR) Workflow](#architecture-decisions-record-adr-workflow)
 
 
 ## Compile source code
@@ -309,3 +310,39 @@ xmake build_documentation
 #### Access
 
 Then you can access it through the file `docs/doxygen/html/index.html`
+
+## Architecture Decisions Record (ADR) Workflow
+
+Each ADR in `docs/decisions/` maps to a GitHub Issue and (eventually) a PR.
+Apply these rules every time work touches an ADR.
+
+### Dependencies
+
+The `depends_on` / `required_by` fields form a DAG that defines implementation order.
+
+**Rule:** an ADR may only move to `in-progress` once all its `depends_on` entries are `completed`.
+
+When writing or modifying an ADR:
+1. Set `depends_on` to every ADR whose completion is a prerequisite.
+2. Add this ADR to `required_by` on each of those dependency ADRs (symmetric relation).
+3. Update the dependency table and implementation order in `docs/adr/README.md`.
+
+### Lifecycle
+
+| Status        | When to set it                                                    |
+|---------------|-------------------------------------------------------------------|
+| `todo`        | ADR written, work not yet started                                 |
+| `in-progress` | Branch created / work begun                                       |
+| `completed`   | PR merged to `main`                                               |
+| `abandoned`   | Decision dropped — add an `## Abandonment` section explaining why |
+
+### Rules
+
+- Starting work: set `status: in-progress`, create the GitHub Issue if absent, fill `github_issue` + `github_issue_url`.
+- Opening a PR: fill `pr` + `pr_url`, add `Closes #<github_issue>` in the PR body so GitHub auto-links it.
+- PR merged: set `status: completed`.
+- Work dropped: set `status: abandoned`, add an `## Abandonment` section with the reason.
+
+### ADR template
+
+See [`adr-template.md`]() for the canonical structure to use when creating a new ADR.
