@@ -30,7 +30,7 @@ Contributions from the community are welcome to enhance and improve this project
 
 ## Core Team
 
- | <a href="https://github.com/Miou-zora"><img alt="Miou-zora" src="https://avatars.githubusercontent.com/u/91665686?v=4" width="100"></a> |
+| <a href="https://github.com/Miou-zora"><img alt="Miou-zora" src="https://avatars.githubusercontent.com/u/91665686?v=4" width="100"></a> |
 | --- |
 | [Miouzora](https://github.com/Miou-zora) |
 
