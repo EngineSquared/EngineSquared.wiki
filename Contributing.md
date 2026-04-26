@@ -27,6 +27,7 @@
     - [Dependency](#dependency)
     - [Build](#build)
     - [Access](#access)
+- [AI](#ai)
 - [Architecture Decisions Record (ADR) Workflow](#architecture-decisions-record-adr-workflow)
   - [Dependencies](#dependencies)
   - [Lifecycle](#lifecycle)
@@ -316,6 +317,24 @@ xmake build_documentation
 #### Access
 
 Then you can access it through the file `docs/doxygen/html/index.html`
+
+## AI
+
+Code should be 100% written by hand. You can use any kind of AI research to understand concepts and find solutions to your problem, but no code should be made or copied / pasted by AI. We know that AI is a tool that helps produce stuff, but code is something that AI doesn't do well at a large scale. A lot of outcomes can be found by not using AI at all:
+
+- If we write too much code to do the same stuff, it means we should think about factorizing it. When using AI, we don't feel the frustration of doing the same stuff multiple times.
+- We can think of stuff we want to implement but not how. AI will give you the easiest way to implement it; sometimes it will use specific tools to do it, but still, the implementation idea will stay small for the context of the project. If we try to adapt the goals of the prompt to have a bigger context of implementation, it will lack context as the project has a very singular one.
+- When writing anything, specifically documentation, with AI and reading it as an external user, it gives a feeling of non-consideration for us. It feels like it is here to fill some problems (for users).
+- By making a PR without AI, it creates a self-QA loop and scrutinizes what we are submitting.
+- We learn better when writing code by ourself. That's maybe not an "industrial" way to create code, but as a teacher, I think that everyone should learn by doing work. We should improve ourself by doing what we love to do. At term, we want to have curious, innovative people loving what they do working with Engine Squared.
+
+At the current state of the art, AI is not a viable solution for a project of this kind (very technical for plenty of kinds of users, including very technical ones). A big notion can be found here: criticism. We want people that have criticism in their mind, thinking about how things should work in a specific context. Sadly AI is not a critic at all in the majority of cases.
+
+But some cases can be found where AI is just a gain of time without degrading the quality of the codebase or even improving it. Those cases happen when we don't specifically need smart people but rather just someone that can produce code quickly.
+
+- One of these cases is the "outcomes" of refactoring. When you need to change one variable name a hundred or a thousand times in the codebase.
+- A second case is when we don’t find a good explanation of a specific concept; then in this case it can be optimal to ask an LLM to explain some concepts to us.
+- As we're currently not using a TDD method to develop Engine², unit tests are mainly non-regression tests. In this case we could implement tests to save the state of the project. But still, we suggest not using AI for tests because of the previous reasons to not use it.
 
 ## Architecture Decisions Record (ADR) Workflow
 
