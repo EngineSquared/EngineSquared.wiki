@@ -337,6 +337,7 @@ But some cases can be found where AI is just a gain of time without degrading th
 - One of these cases is the "outcomes" of refactoring. When you need to change one variable name a hundred or a thousand times in the codebase.
 - A second case is when we don’t find a good explanation of a specific concept; then in this case it can be optimal to ask an LLM to explain some concepts to us.
 - As we're currently not using a TDD method to develop Engine², unit tests are mainly non-regression tests. In this case we could implement tests to save the state of the project. But still, we suggest not using AI for tests because of the previous reasons to not use it.
+- We can also use AI to do a review of our code. Still, this will ask us to have criticism about AI suggestions but most of the time, those are beneficial to the codebase.
 
 ## Architecture Decisions Record (ADR) Workflow
 
