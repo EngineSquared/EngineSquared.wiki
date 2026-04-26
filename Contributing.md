@@ -34,7 +34,7 @@ This document explains how to contribute to Engine².
   - [Dependencies](#dependencies)
   - [Lifecycle](#lifecycle)
   - [Rules](#rules)
-  - [ADR template][#adr-template]
+  - [ADR template](#adr-template)
 - [Release](#release)
 
 
