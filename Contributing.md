@@ -1,5 +1,7 @@
 # Contributing
 
+This document explains how to contribute to Engine².
+
 ## Table of Contents
 
 - [Build the project](#build-the-project)
