@@ -28,6 +28,12 @@
     - [Build](#build)
     - [Access](#access)
 - [Architecture Decisions Record (ADR) Workflow](#architecture-decisions-record-adr-workflow)
+  - [Dependencies](#dependencies)
+  - [Lifecycle](#lifecycle)
+  - [Rules](#rules)
+  - [ADR template][#adr-template]
+- [Release](#release)
+
 
 
 ## Compile source code
@@ -346,3 +352,22 @@ When writing or modifying an ADR:
 ### ADR template
 
 See [`adr-template.md`]() for the canonical structure to use when creating a new ADR.
+
+## Release
+
+When writing a new release you should follow some rules.
+
+- When writing the title, use the [Semantic Versioning](https://semver.org).
+- For the content, use the GitHub release generator an then update it with this:
+  - (Optional) Add a description of the release for what is the major stuffs added just after "What's Changed"
+  - Split PRs depending on their types (docs, feat, test, etc.) and add emojis like this: 
+    - 📝 Documentation
+    - ✨ Feature
+    - 🐛 Fix
+    - ✅ Test
+    - ♻️ Refactor
+    - 🛠️ Build
+    - 🐙 CI
+    - 📈 Perfomance
+    - 🧼 Chore
+  - Add an emoji (👥) before "New Contributors".
