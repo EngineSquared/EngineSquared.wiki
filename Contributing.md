@@ -322,7 +322,7 @@ Then you can access it through the file `docs/doxygen/html/index.html`
 
 ## AI
 
-Code should be 100% written by hand. You can use any kind of AI research to understand concepts and find solutions to your problem, but no code should be made or copied / pasted by AI. We know that AI is a tool that helps produce stuff, but code is something that AI doesn't do well at a large scale. A lot of outcomes can be found by not using AI at all:
+Code should be 100% written by hand. You can use any kind of AI research to understand concepts and find solutions to your problem, but no code should be made or copied / pasted by AI. We know that AI is a tool that helps produce stuff, but code is something that AI doesn't do well at a large scale with a very specific context. A lot of outcomes can be found by not using AI at all:
 
 - If we write too much code to do the same stuff, it means we should think about factorizing it. When using AI, we don't feel the frustration of doing the same stuff multiple times.
 - We can think of stuff we want to implement but not how. AI will give you the easiest way to implement it; sometimes it will use specific tools to do it, but still, the implementation idea will stay small for the context of the project. If we try to adapt the goals of the prompt to have a bigger context of implementation, it will still lack of context as the project has a very singular one.
