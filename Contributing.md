@@ -91,6 +91,9 @@ If the pull request is related to a graphical feature, you have to add a screens
 To meet the requirements of the project, the pull request has to be approved by one member of the core team and have tests if applicable. (Look at [Testing Policies](#testing-policies) for more details)
 
 > [!IMPORTANT]
+> You need to have the whole (last) CI to pass to validate your PR.
+
+> [!IMPORTANT]
 > In the case your feature is "critical" (we don't have a definition of "critical" yet but for example, it can be a major feature), you must add "critical" label to your pull request.
 > If it's a draft, it will do nothing.
 > If it's a final version, it will be automatically merged only if all the core team members approve it (and all other needed CI job succeed).
