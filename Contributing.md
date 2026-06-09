@@ -201,13 +201,21 @@ This directory contains all core elements for the engine to work properly. As a 
 
 This directory contains all `plugin`s of the engine. Those plugins should all have the same layout structure:
 - `examples` directory should contains a list of example folder with `xmake.lua` file inside that compile an executable binary.
-- `src`: all source files related to the implementation of the plugin
-  - `component`
-  - `component`
-  - `component`
-  - `component`
+- `src`: all source files related to the implementation of the plugin. All of them are optional depending on there content (avoid empty directory)
+  - `component`: all files related to `component`s
+  - `event`: all files related to `event`s
+  - `exception`: all files related to `exception`s
+  - `plugin`: the plugin class files
+  - `resource`: all files related to `resource`s
+  - `scheduler`: all files related to `scheduler`s
+  - `system`:  all files related to `system`s
+  - `utils`: everything else
+  - `...`: if there is any other kind of directory necessary or cleaner, feel free to add one and explain it in the PR. You should also add it in `xmake plugin` task and the template.
 - `tests`
+  - `main.cpp`: gtest main file
+  - `...`: add any .cpp test file here
 - `xmake.lua`
+
 ## Coding style
 
 To have a consistent codebase, we follow a coding style. This coding style is enforced by clang-format. You can find the configuration file in the root of the project.
