@@ -15,6 +15,7 @@ This document explains how to contribute to Engine².
     - [Type](#type)
     - [Scope](#scope)
     - [Summary](#summary)
+- [Codebase Structure](#codebase-structure)
 - [Coding Style](#coding-style)
   - [Local Coding Style](#local-coding-style)
     - [Apply the coding style](#apply-the-coding-style)
@@ -186,6 +187,27 @@ Use the summary field to provide a succinct description of the change:
 > [!IMPORTANT]
 > We a CI that check if your commit message is correct. If it's not, you will have to change it before pushing your code.
 
+## Codebase Structure
+
+### Source Directories
+
+You can find all the source files inside `/src` directory and this is splitted into 3 different directory: `engine`, `plugin` & `utils`.
+
+#### `engine`
+
+This directory contains all core elements for the engine to work properly. As a key value of the projet, this part should remain the most smaller possible to avoid having too much complexity and rigidity. If possible, all features should be made with `plugin`s.
+
+#### `plugin`
+
+This directory contains all `plugin`s of the engine. Those plugins should all have the same layout structure:
+- `examples` directory should contains a list of example folder with `xmake.lua` file inside that compile an executable binary.
+- `src`: all source files related to the implementation of the plugin
+  - `component`
+  - `component`
+  - `component`
+  - `component`
+- `tests`
+- `xmake.lua`
 ## Coding style
 
 To have a consistent codebase, we follow a coding style. This coding style is enforced by clang-format. You can find the configuration file in the root of the project.
