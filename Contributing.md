@@ -191,30 +191,36 @@ Use the summary field to provide a succinct description of the change:
 
 ### Source Directories
 
-You can find all the source files inside `/src` directory and this is splitted into 3 different directory: `engine`, `plugin` & `utils`.
+You can find all the source files inside `/src` directory and this is split into 3 different directories: `engine`, `plugin` & `utils`.
 
 #### `engine`
 
-This directory contains all core elements for the engine to work properly. As a key value of the projet, this part should remain the most smaller possible to avoid having too much complexity and rigidity. If possible, all features should be made with `plugin`s.
+This directory contains all core elements for the engine to work properly. As a key value of the project, this part should remain as small as possible to avoid having too much complexity and rigidity. If possible, all features should be made with `plugin`s.
 
 #### `plugin`
 
-This directory contains all `plugin`s of the engine. Those plugins should all have the same layout structure:
-- `examples` directory should contains a list of example folder with `xmake.lua` file inside that compile an executable binary.
-- `src`: all source files related to the implementation of the plugin. All of them are optional depending on there content (avoid empty directory)
+This directory contains all `plugin`s of the engine. Those plugins must all have the same layout structure:
+- `examples` directory should contain a list of example folders with `xmake.lua` file inside that compile into executable binaries.
+- `src`: all source files related to the implementation of the plugin. All of them are optional depending on their content (avoid empty directories)
   - `component`: all files related to `component`s
   - `event`: all files related to `event`s
   - `exception`: all files related to `exception`s
-  - `plugin`: the plugin class files
+  - `plugin`: plugin class files
   - `resource`: all files related to `resource`s
   - `scheduler`: all files related to `scheduler`s
   - `system`:  all files related to `system`s
   - `utils`: everything else
-  - `...`: if there is any other kind of directory necessary or cleaner, feel free to add one and explain it in the PR. You should also add it in `xmake plugin` task and the template.
+  - `...`: if there is any other kind of directory necessary or cleaner, feel free to add one and explain it in the PR. You should also add it in the `xmake plugin` task and the template.
 - `tests`
   - `main.cpp`: gtest main file
   - `...`: add any .cpp test file here
 - `xmake.lua`
+
+You can find the template of plugins inside `/tools/xmake/plugins/template`.
+
+#### `utils`
+
+Everything in this directory is used near or far in multiple locations in the codebase, from core of the engine to any kind of plugin. 
 
 ## Coding style
 
